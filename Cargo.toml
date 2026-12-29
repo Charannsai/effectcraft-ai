@@ -73,8 +73,8 @@ wasmi = { version = "2", default-features = false, features = ["std", "validate"
 # geometry / fonts
 kurbo = { version = "0.13", features = ["serde"] }
 tiny-skia = { version = "0.12", default-features = false, features = ["std", "simd"] }
-skrifa = { version = "0.44", default-features = false, features = ["std"] }
-harfrust = { version = "0.12", default-features = false, features = ["std"] }
+skrifa = { version = "0.47", default-features = false, features = ["std"] }
+harfrust = { version = "0.13", default-features = false, features = ["std"] }
 exr = "1.74"
 image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
 same-file = "1.0"
@@ -107,7 +107,7 @@ filmcraft-project = { git = "https://github.com/storytold/filmcraft", rev = "09a
 filmcraft-geom = { git = "https://github.com/storytold/filmcraft", rev = "09aaf9bf15d510eda1c413c0ccabb1d7e08b41c5" }
 
 # gpu (the same wgpu eframe / egui-wgpu use)
-wgpu = { version = "30.0.1", features = ["fragile-send-sync-non-atomic-wasm"] }
+wgpu = { version = "31.0.1", features = ["fragile-send-sync-non-atomic-wasm"] }
 bytemuck = "1"
 pollster = "1"
 
@@ -120,8 +120,8 @@ craft-ui = { version = "0.1.0", git = "https://github.com/storytold/craft-libs",
 egui = { version = "0.37", default-features = false, features = ["default_fonts", "monochrome_emoji_fonts"] }
 eframe = { version = "0.37", default-features = false }
 egui_kittest = "0.37"
-rfd = "0.17"
-cpal = "0.16"
+rfd = "0.18"
+cpal = "0.18"
 # The operating system's interface language (MIT/Apache-2.0, no dependencies on desktop).
 sys-locale = "0.3"
 
